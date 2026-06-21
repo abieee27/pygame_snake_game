@@ -1,0 +1,19 @@
+class GameObject:
+    def draw(self):
+        pass
+
+
+class Snake(GameObject):
+    def draw(self):
+        print("Drawing Snake")
+
+
+class Food(GameObject):
+    def draw(self):
+        print("Drawing Food")
+
+
+objects = [Snake(), Food()]
+
+for obj in objects:
+    obj.draw()
